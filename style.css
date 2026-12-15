@@ -1,0 +1,10 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial}
+.navbar{background:#0a7a42;color:white;padding:15px 5%;display:flex;justify-content:space-between}
+.logo{font-size:24px;font-weight:bold}.logo span{color:#ffe500}
+.navbar a{color:white;margin-left:10px;text-decoration:none}
+.container{padding:20px 5%}.grid{display:flex;flex-wrap:wrap;gap:15px}
+.card{border:1px solid #ddd;padding:10px;width:220px;border-radius:8px}
+.btn{background:#0a7a42;color:white;padding:8px 12px;text-decoration:none;display:inline-block;border-radius:5px}
+.box{width:350px;margin:50px auto;border:1px solid #ddd;padding:20px}
+.box input,.box textarea{width:100%;padding:10px;margin:8px 0}
+.box button{width:100%;padding:10px;background:#0a7a42;color:white;border:none}
